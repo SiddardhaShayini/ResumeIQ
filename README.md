@@ -37,6 +37,8 @@
 
 ## Architecture Overview
 
+![ResumeIQ Architecture Diagram](assets/architecture/architecture_diagram.svg)
+
 ### Two-Agent Pipeline
 
 ```
