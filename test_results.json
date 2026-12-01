@@ -1,0 +1,283 @@
+{
+  "suite": "ResumeIQ Offline Evaluation",
+  "timestamp": "2026-12-01T06:07:47.452120+00:00",
+  "api_calls_made": 0,
+  "rouge_backend": "rouge-score",
+  "bleu_backend": "nltk",
+  "results": {
+    "pdf_parse_quality": [
+      {
+        "name": "PDFParseQuality",
+        "scores": {
+          "overall": 1.0,
+          "printable_ratio": 0.9727,
+          "chars_per_page": 1098.0,
+          "bytes_per_char": 1.07
+        },
+        "details": {
+          "char_count": 1098,
+          "page_count": 1,
+          "has_text": true,
+          "good_density": true,
+          "bpc_in_range": true,
+          "printable_ratio_ok": true
+        }
+      }
+    ],
+    "prompt_format": [
+      {
+        "name": "PromptFormat-agent1",
+        "scores": {
+          "compliant": 1.0
+        },
+        "details": {
+          "token_estimate": 501,
+          "checks": {
+            "non_empty": true,
+            "has_system_block": true,
+            "has_input_tag": true,
+            "has_answer_tag": true,
+            "token_estimate_ok": true
+          }
+        }
+      },
+      {
+        "name": "PromptFormat-agent2",
+        "scores": {
+          "compliant": 1.0
+        },
+        "details": {
+          "token_estimate": 447,
+          "checks": {
+            "non_empty": true,
+            "has_system_block": true,
+            "has_input_tag": true,
+            "has_answer_tag": true,
+            "token_estimate_ok": true
+          }
+        }
+      }
+    ],
+    "agent_one": [
+      {
+        "name": "Agent1-Structure",
+        "scores": {
+          "completeness": 1.0
+        },
+        "details": {
+          "present": [
+            "ats_score",
+            "education_summary",
+            "experience_summary",
+            "skill_gaps",
+            "soft_skills",
+            "technical_skills"
+          ],
+          "missing": []
+        }
+      },
+      {
+        "name": "ATSPlausibility",
+        "scores": {
+          "valid": 1.0
+        },
+        "details": {
+          "ats_score": 82
+        }
+      },
+      {
+        "name": "ROUGE",
+        "scores": {
+          "rouge1_f": 0.385,
+          "rouge2_f": 0.1706,
+          "rougeL_f": 0.1502
+        },
+        "details": {}
+      },
+      {
+        "name": "BLEU",
+        "scores": {
+          "bleu4": 0.0666
+        },
+        "details": {}
+      },
+      {
+        "name": "KeywordCoverage",
+        "scores": {
+          "coverage": 1.0
+        },
+        "details": {
+          "found": [
+            "Python",
+            "FastAPI",
+            "Kubernetes",
+            "Docker",
+            "PostgreSQL"
+          ],
+          "missing": []
+        }
+      }
+    ],
+    "agent_two": [
+      {
+        "name": "Agent2-Structure",
+        "scores": {
+          "completeness": 1.0
+        },
+        "details": {
+          "present": [
+            "missing_skills_roadmap",
+            "resume_bullet_improvements",
+            "top_job_roles"
+          ],
+          "missing": []
+        }
+      },
+      {
+        "name": "Agent2-RoleCount",
+        "scores": {
+          "correct_count": 1.0
+        },
+        "details": {
+          "expected": 5,
+          "got": 5
+        }
+      },
+      {
+        "name": "Agent2-MatchPercentRange",
+        "scores": {
+          "all_valid": 1.0
+        },
+        "details": {
+          "invalid": []
+        }
+      },
+      {
+        "name": "KeywordCoverage",
+        "scores": {
+          "coverage": 0.8
+        },
+        "details": {
+          "found": [
+            "Kubernetes",
+            "Terraform",
+            "Platform",
+            "DevOps"
+          ],
+          "missing": [
+            "SRE"
+          ]
+        }
+      }
+    ],
+    "edge_cases": [
+      {
+        "name": "Agent1-Structure",
+        "scores": {
+          "completeness": 0.0
+        },
+        "details": {
+          "present": [],
+          "missing": [
+            "ats_score",
+            "education_summary",
+            "experience_summary",
+            "skill_gaps",
+            "soft_skills",
+            "technical_skills"
+          ]
+        }
+      },
+      {
+        "name": "ATSPlausibility",
+        "scores": {
+          "valid": 0.0
+        },
+        "details": {
+          "ats_score": null
+        }
+      },
+      {
+        "name": "Agent1-Structure",
+        "scores": {
+          "completeness": 1.0
+        },
+        "details": {
+          "present": [
+            "ats_score",
+            "education_summary",
+            "experience_summary",
+            "skill_gaps",
+            "soft_skills",
+            "technical_skills"
+          ],
+          "missing": []
+        }
+      },
+      {
+        "name": "ATSPlausibility",
+        "scores": {
+          "valid": 0.0
+        },
+        "details": {
+          "ats_score": 150
+        }
+      },
+      {
+        "name": "Agent2-Structure",
+        "scores": {
+          "completeness": 1.0
+        },
+        "details": {
+          "present": [
+            "missing_skills_roadmap",
+            "resume_bullet_improvements",
+            "top_job_roles"
+          ],
+          "missing": []
+        }
+      },
+      {
+        "name": "Agent2-RoleCount",
+        "scores": {
+          "correct_count": 0.0
+        },
+        "details": {
+          "expected": 5,
+          "got": 2
+        }
+      },
+      {
+        "name": "Agent2-MatchPercentRange",
+        "scores": {
+          "all_valid": 1.0
+        },
+        "details": {
+          "invalid": []
+        }
+      }
+    ]
+  },
+  "summary": {
+    "total_metric_checks": 19,
+    "passed": 13,
+    "failed": 6,
+    "pass_rate": 0.6842,
+    "mean_scores": {
+      "overall": 1.0,
+      "printable_ratio": 0.9727,
+      "chars_per_page": 1098.0,
+      "bytes_per_char": 1.07,
+      "compliant": 1.0,
+      "completeness": 0.8,
+      "valid": 0.3333,
+      "rouge1_f": 0.385,
+      "rouge2_f": 0.1706,
+      "rougeL_f": 0.1502,
+      "bleu4": 0.0666,
+      "coverage": 0.9,
+      "correct_count": 0.5,
+      "all_valid": 1.0
+    }
+  }
+}

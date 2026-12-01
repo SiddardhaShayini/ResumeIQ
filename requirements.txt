@@ -1,0 +1,31 @@
+# ResumeIQ – Python dependencies
+# ================================
+# Install with: pip install -r requirements.txt
+
+# ── Core framework ───────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── PDF extraction ───────────────────────────────────────────────────────────
+PyPDF2>=3.0.1
+
+# ── HTTP client (IAM token exchange + watsonx.ai REST) ──────────────────────
+requests>=2.31.0
+
+# ── Data / tabular (dashboard page) ─────────────────────────────────────────
+pandas>=2.0.0
+plotly>=5.20.0
+
+# ── Environment variable loading ─────────────────────────────────────────────
+python-dotenv>=1.0.0
+
+# ── Offline evaluation metrics (optional but recommended) ───────────────────
+# ROUGE scores
+rouge-score>=0.1.2
+# BLEU scores + tokeniser
+nltk>=3.8.1
+
+# ── IBM Cloud Object Storage (optional – leave commented if not using COS) ───
+ibm-cos-sdk>=2.13.0
+
+# ── Testing ──────────────────────────────────────────────────────────────────
+pytest>=8.0.0
