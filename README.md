@@ -9,7 +9,10 @@
 [![Zero API Calls](https://img.shields.io/badge/Offline%20Tests-0%20API%20calls-brightgreen?style=flat-square&logo=checkmarx&logoColor=white)](tests/)
 
 > Built on **IBM Granite** (`ibm/granite-4-h-small`) via the **IBM watsonx.ai** REST API
+
 > Two-agent pipeline · Streamlit UI · IBM COS archival · Offline evaluation suite
+
+🚀 **Live Demo:** https://resumeiqsid.streamlit.app/
 
 ---
 
